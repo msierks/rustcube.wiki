@@ -1,6 +1,9 @@
+GC
 * http://www.bsfree.org/hack/documents/gekko_user_manual.pdf
 * https://www.nxp.com/files/product/doc/MPCFPE32B.pdf
 * http://www.gc-forever.com/wiki/index.php?title=Apploader
 * http://hitmen.c02.at/files/yagcd/yagcd/frames.html
 * http://www.gc-forever.com/wiki/index.php?title=Bootrom#Effective_Address_.28Dolphin_OS.29
 
+Wii
+* http://www.nxp.com/files/product/doc/MPCFPE32B.pdf
