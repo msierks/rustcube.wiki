@@ -7,3 +7,4 @@ GC
 
 Wii
 * http://www.nxp.com/files/product/doc/MPCFPE32B.pdf
+* http://wiibrew.org/wiki/Hardware
