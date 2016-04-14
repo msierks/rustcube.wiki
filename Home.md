@@ -9,3 +9,4 @@ GC
 Wii
 * http://www.nxp.com/files/product/doc/MPCFPE32B.pdf
 * http://wiibrew.org/wiki/Hardware
+* http://wiibrew.org/wiki/Assembler_Tutorial#Integer_Arithmetic_Instructions
