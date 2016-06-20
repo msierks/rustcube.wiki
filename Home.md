@@ -7,6 +7,7 @@ GC
 * http://delroth.net/slides/re-emu-dsp.pdf
 
 Wii
-* http://www.nxp.com/files/product/doc/MPCFPE32B.pdf
 * http://wiibrew.org/wiki/Hardware
 * http://wiibrew.org/wiki/Assembler_Tutorial#Integer_Arithmetic_Instructions
+* http://wiibrew.org/wiki/Hardware/Starlet
+* http://www.atmel.com/images/arm_926ejs_trm.pdf
