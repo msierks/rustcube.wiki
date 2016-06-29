@@ -5,6 +5,7 @@ GC
 * http://hitmen.c02.at/files/yagcd/yagcd/frames.html
 * http://www.gc-forever.com/wiki/index.php?title=Bootrom#Effective_Address_.28Dolphin_OS.29
 * http://delroth.net/slides/re-emu-dsp.pdf
+* http://wiibrew.org/wiki/Paired_single#Loading_and_Storing
 
 Wii
 * http://wiibrew.org/wiki/Hardware
