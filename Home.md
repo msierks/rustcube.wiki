@@ -12,3 +12,4 @@ Wii
 * http://wiibrew.org/wiki/Assembler_Tutorial#Integer_Arithmetic_Instructions
 * http://wiibrew.org/wiki/Hardware/Starlet
 * http://www.atmel.com/images/arm_926ejs_trm.pdf
+* https://pokeacer.xyz/wii/pdf/VI.pdf
